@@ -1,1 +1,2 @@
 Bottle: 10
+Student discount: 10 percent
